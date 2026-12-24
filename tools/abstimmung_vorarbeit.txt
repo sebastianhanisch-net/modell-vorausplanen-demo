@@ -1,0 +1,45 @@
+# Einstellungsläufe der Vorarbeit (Zufalls-Seeds 11 und 12, Dreamer nur 11). Zeile: Verfahren Zufalls-Seeds Name Einstellungen
+sac 11 sac_a1 utd=1 gesamt=30000 grenze=200
+sac 11 sac_a2 utd=4 gesamt=30000 grenze=300
+sac 11 sac_a3 utd=1 nstep=3 gesamt=30000 grenze=200
+sac 11 sac_a4 utd=1 nstep=3 lr=3e-3 gesamt=30000 grenze=200
+dreamer 11 dr_b2 ups=0.5 gesamt=10000 grenze=900
+sac 11,12 sac_b1 utd=4 gesamt=10000 grenze=200
+sac 11,12 sac_b2 utd=4 vorlauf=500 gesamt=10000 grenze=200
+sac 11,12 sac_b3 utd=8 vorlauf=500 gesamt=10000 grenze=300
+sac 11,12 sac_b4 utd=8 n_umg=1 vorlauf=500 nstep=3 gesamt=10000 grenze=300
+ppo 11 ppo_a1 gesamt=200000 grenze=200
+ppo 11 ppo_a2 gamma=0.9 gesamt=200000 grenze=200
+ppo 11 ppo_a3 lr=3e-3 gesamt=200000 grenze=200
+ppo 11 ppo_a4 epochen=20 gesamt=200000 grenze=200
+ppo 11 ppo_a5 n_umg=4 t=128 gesamt=200000 grenze=200
+ppo 11 ppo_a6 n_umg=16 t=32 gesamt=200000 grenze=200
+ppo 11 ppo_a7 ent=0.01 gesamt=200000 grenze=200
+ppo 11 ppo_a8 gamma=0.98 gesamt=200000 grenze=200
+ppo 11,12 ppo_a3 lr=3e-3 gesamt=200000 grenze=200
+ppo 11,12 ppo_b1 lr=3e-3 epochen=20 gesamt=200000 grenze=200
+ppo 11,12 ppo_b2 lr=1e-2 gesamt=200000 grenze=200
+ppo 11,12 ppo_b3 lr=3e-3 epochen=20 ent=0.01 gesamt=200000 grenze=200
+ppo 11,12 ppo_b4 lr=3e-3 epochen=20 n_umg=16 t=32 gesamt=200000 grenze=200
+ppo 11,12 ppo_b5 lr=3e-3 epochen=20 n_umg=8 t=64 gesamt=200000 grenze=200
+ppo 11,12 ppo_b6 lr=1e-2 epochen=20 ent=0.01 gesamt=200000 grenze=200
+ppo 11,12 ppo_b7 lr=3e-3 epochen=20 gamma=0.9 gesamt=200000 grenze=200
+ppo 11,12 ppo_b8 lr=3e-3 epochen=20 breite=128 mb=128 gesamt=200000 grenze=200
+ppo 11,12 ppo_c1 lr=3e-3 epochen=20 breite=128 mb=128 n_umg=16 t=32 gesamt=100000 grenze=150
+ppo 11,12 ppo_c2 lr=6e-3 epochen=20 breite=128 mb=128 gesamt=100000 grenze=150
+ppo 11,12 ppo_c3 lr=3e-3 epochen=40 breite=128 mb=128 gesamt=100000 grenze=150
+ppo 11,12 ppo_c4 lr=3e-3 epochen=20 breite=128 mb=128 n_umg=4 t=128 gesamt=100000 grenze=150
+dreamer 11 dr_c1 ups=0.5 vorlauf=500 gesamt=7000 grenze=600
+dreamer 11 dr_c2 ups=1.0 vorlauf=500 vortraining=100 gesamt=5000 grenze=900
+ppo 11,12 ppo_d04 lr=3e-3 epochen=4 breite=128 mb=128 n_umg=4 t=128 gesamt=100000 grenze=150
+ppo 11,12 ppo_d12 lr=3e-3 epochen=12 breite=128 mb=128 n_umg=4 t=128 gesamt=100000 grenze=150
+ppo 11,12 ppo_d24 lr=3e-3 epochen=24 breite=128 mb=128 n_umg=4 t=128 gesamt=100000 grenze=150
+ppo 11,12 ppo_e04 lr=3e-3 epochen=4 breite=128 mb=128 n_umg=4 t=128 ent=0.03 gesamt=100000 grenze=150
+ppo 11,12 ppo_e12 lr=3e-3 epochen=12 breite=128 mb=128 n_umg=4 t=128 ent=0.03 gesamt=100000 grenze=150
+ppo 11,12 ppo_e24 lr=3e-3 epochen=24 breite=128 mb=128 n_umg=4 t=128 ent=0.03 gesamt=100000 grenze=150
+ppo 11,12 ppo_f32 lr=3e-3 epochen=32 breite=128 mb=128 n_umg=4 t=128 gesamt=60000 grenze=150
+ppo 11,12 ppo_f24r lr=3e-3 epochen=24 breite=128 mb=128 n_umg=16 t=32 gesamt=60000 grenze=150
+ppo 11,12 ppo_f24l lr=6e-3 epochen=24 breite=128 mb=128 n_umg=4 t=128 gesamt=60000 grenze=150
+ppo 11,12 ppo_f24k lr=3e-3 epochen=24 breite=128 mb=128 n_umg=4 t=64 gesamt=60000 grenze=150
+ppo 11,12 ppo_f24g lr=3e-3 epochen=24 breite=128 mb=128 n_umg=4 t=128 gamma=0.9 gesamt=60000 grenze=150
+dreamer 11 dr_c3 ups=2.0 vorlauf=500 vortraining=100 gesamt=4000 grenze=800
