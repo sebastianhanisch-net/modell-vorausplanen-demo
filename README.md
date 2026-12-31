@@ -21,7 +21,7 @@ Reichen mit gelerntem Modell weniger echte Schritte als ohne Modell, und was ist
 * **Welt (Pendel):** Winkel θ (0 = oben), Drehgeschwindigkeit ω mit |ω| ≤ 8, drei Züge Drehmoment −2, 0, +2, Takt 0,05 s, g = 10, ω' = ω + (15 sin θ + 3u)·0,05, θ' = θ + ω'·0,05. Keine Störung.
 * **Beobachtung:** (cos θ, sin θ, ω/8). **Belohnung:** −(θ² + 0,1 ω² + 0,001 u²) mit θ in [−π, π). Episode: 200 Schritte.
 * **Erfolg:** |θ| < 0,3 in jedem Schritt 151 bis 200. Gemessen als Anteil von 100 Teststarts (Zufalls-Seed 1000).
-* **Echte Schritte bis 80 %:** erste Auswertung mit mindestens 80 % Erfolg, Auswertung alle 250 Schritte.
+* **Echte Schritte bis 80 %:** erste Auswertung mit mindestens 80 % Erfolg, Auswertung alle 250 Schritte (PPO: nach jedem Stapel von 512 Schritten).
 
 Die Formeln stehen im 📐-Expander der App.
 
@@ -66,7 +66,7 @@ Voreingestellt ist in der App der Zufalls-Seed 2: Er erreicht 80 % nach 500 Schr
 
 * **Der Vergleich ist nicht gleich gestellt:** Der Planer kennt die Belohnungsformel, PPO und SAC lernen sie aus Versuchen.
 * **Die Einstellungen wurden ungleich lang gesucht:** PPO über 31, SAC über 8 (Zufalls-Seeds 11 und 12, die ersten Versuche nur auf 11), der Planer über 4 Netz- und Lernschrittwahlen und sechs Planungstiefen, dazu am wahren Modell zwei Aufteilungen mit längeren Blöcken.
-* **Der Planer rechnet bei jeder Entscheidung,** ein fertiges Netz nicht. Sind echte Schritte billig (Simulator) und soll das Entscheiden schnell sein, ist ein Verfahren ohne Modell der einfachere Weg.
+* **Der Planer sucht bei jeder Entscheidung neu,** ein fertiges Netz rechnet nur einmal vorwärts. Sind echte Schritte billig (Simulator) und soll das Entscheiden schnell sein, ist ein Verfahren ohne Modell der einfachere Weg.
 * **Kein PETS und kein PlaNet:** PETS nimmt mehrere Netze und eine Zufallssuche (CEM), PlaNet lernt aus Bildern und sucht ebenfalls mit CEM. Hier sind es ein Netz, die 81 Zugfolgen aus vier Blöcken und der Zustand direkt. Nur dieses Pendel.
 
 ## Verifikation

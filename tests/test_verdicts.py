@@ -36,7 +36,7 @@ def test_kern_ohne_erfolg():
 def test_vorhersage_reicht_oder_nicht():
     art, text = ev.verdict_vorhersage(0.05, 45.0, 20, 3000, 10, 10, 29.5)
     assert art == "success" and "ab Schritt 45" in text and "0,05 rad" in text and "nach 3.000 echten" in text
-    assert "Für die Planung reicht das" in text and "ab den Teststarts" in text and "Schritt 50 oder 100" in text and "schon ab Schritt 29" in text
+    assert "Für die Planung reicht das" in text and "ab den Teststarts" in text and "Schritt 50 oder 100" in text and "frühestens ab Schritt 29" in text
     art, text = ev.verdict_vorhersage(0.6, 12.0, 20, 250, 4, 10, 8.0)
     assert art == "warning" and "ab Schritt 12" in text and "reicht das" not in text
     art, text = ev.verdict_vorhersage(0.05, 61.0, 60, 3000, 10, 10, 29.0)

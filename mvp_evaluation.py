@@ -65,7 +65,7 @@ def verdict_vorhersage(fehler_median: float, erster_median: float, voraus: int, 
     erst = f"im Median erst nach mehr als {horizont} Schritten" if erster_median > horizont else f"im Median ab Schritt {ganz(erster_median)}"
     basis = (f"Modell nach {ganz(stand)} echten Schritten, Vorhersagen ab den Teststarts, Median über die Läufe: nach {voraus} Schritten liegt der "
              f"Winkel im Median {komma(fehler_median, 2)} rad daneben; die Schwelle {komma(schwelle, 1)} rad wird {erst} überschritten. "
-             f"Beginnt die Vorhersage später in derselben Episode (Schritt {' oder '.join(map(str, C.BEGINNE))}), dann schon ab Schritt "
+             f"Beginnt die Vorhersage später in derselben Episode (Schritt {' oder '.join(map(str, C.BEGINNE))}), dann frühestens ab Schritt "
              f"{ganz(math.floor(spaeter))}.")
     plan = P.BLOECKE * P.LAENGE
     if erster_median <= plan:

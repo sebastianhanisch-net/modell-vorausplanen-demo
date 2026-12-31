@@ -47,6 +47,14 @@ def test_ohne_modell_echte_schritte():
     assert "SAC im Median 1.250 (zwischen 750 und 3.000), PPO im Median 4.608 (zwischen 3.072 und 6.144)" in README
 
 
+def test_auswertungsabstand():
+    for art, abstand in (("planer", 250), ("sac", 250), ("ppo", 512)):
+        for seed, eintraege in DATEN[art]["seeds"].items():
+            schritte = [e["schritte"] for e in eintraege]
+            assert schritte == [abstand * (i + 1) for i in range(len(schritte))], (art, seed)
+    assert "Auswertung alle 250 Schritte (PPO: nach jedem Stapel von 512 Schritten)" in README
+
+
 def test_kernaussage_des_planes():
     """„Mit gelerntem Modell reichen wenige hundert echte Schritte“: Median unter 1.000 und unter beiden Verfahren ohne Modell."""
     med = {art: T.median_schritte(_erreicht(art)) for art in T.ARTEN}

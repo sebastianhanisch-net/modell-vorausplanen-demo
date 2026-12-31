@@ -178,7 +178,7 @@ st.markdown(f"**Wie weit die Vorhersage trägt, wenn sie später beginnt** (Stan
 st.table([{"Vorhersage ab Schritt": b, "Schwelle 0,3 rad im Median nach Schritten": f"{T.horizont_median(stand, b)[1]:g}".replace(".", ","),
            "Winkelfehler nach 20 Schritten (rad)": komma(float(T.horizont_median(stand, b)[0][P.BLOECKE * P.LAENGE]), 2)}
           for b in (0, *C.BEGINNE)])
-st.caption("Ab Schritt 0 heißt ab den Teststarts; die späteren Lagen liegen auf denselben Bahnen, beim Halten oben oder auf dem Weg dorthin.")
+st.caption("Ab Schritt 0 heißt ab den Teststarts; die späteren Lagen liegen auf denselben Bahnen; bei gelungenen Läufen beim Halten oben oder auf dem Weg dorthin.")
 
 st.markdown("---")
 
